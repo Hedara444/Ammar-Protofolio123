@@ -1,5 +1,4 @@
 import React, { useEffect, useRef } from 'react'
-import Hero from '../components/Hero'
 import Container from '../components/Container'
 import GlassCard from '../components/GlassCard'
 import ScrollStory from '../components/ScrollStory'

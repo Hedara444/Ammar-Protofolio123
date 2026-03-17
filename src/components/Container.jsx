@@ -7,7 +7,6 @@ const Container = ({ children, className = '', color = 'brand-red', title }) => 
                   color === 'brand-gray' ? 'bg-brand-gray' : 'bg-brand-red';
   
   const textClass = color === 'brand-black' ? 'text-brand-white' : 'text-brand-black';
-  const borderClass = color === 'brand-black' ? 'border-brand-gray' : 'border-brand-black';
 
   return (
     <div className={`relative p-6 md:p-10 rounded-lg shadow-2xl ${bgClass} ${textClass} ${className} overflow-hidden group`}>
